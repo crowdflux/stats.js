@@ -30,7 +30,7 @@
   },
   "homepage": "https://github.com/mrdoob/stats.js",
   "devDependencies": {
-    "rollup": "^0.36.0",
+    "rollup": "^2.80.0",
     "uglifyjs": "^2.4.10"
   }
 }
